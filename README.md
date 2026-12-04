@@ -2,9 +2,6 @@
 
 A lightweight, cloud-connected personal subscription tracker built with **HTML**, **CSS**, **JavaScript**, and **Supabase (PostgreSQL)**. It helps track recurring monthly and yearly expenses, upcoming renewal dates, and total annual spending from any device.
 
-## Live Demo
-[View Live App on GitHub Pages](http://Blessing-max18.github.io/Subcription-Tracker/)
-
 
 ## Features
 * **Real-Time Cloud Sync:** Powered by a live PostgreSQL SQL database via Supabase.
